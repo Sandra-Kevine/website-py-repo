@@ -170,6 +170,15 @@ nav a.active {
     padding: 2rem;
 }
 
+.profile-photo {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+}
+
 .mini-profile {
     display: flex;
     flex-direction: column;
@@ -313,6 +322,15 @@ nav a.active {
 .skills-box h3 {
     margin-top: 0;
     color: var(--primary-dark);
+}
+
+.credential-card h3 {
+    margin: 0 0 0.5rem;
+    color: var(--primary-dark);
+}
+
+.credential-status {
+    margin-bottom: 0.75rem;
 }
 
 .pill-list {

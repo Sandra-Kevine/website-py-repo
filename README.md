@@ -15,6 +15,8 @@ sandra-personal-website
 │   ├── js
 │   │   └── script.js     # JavaScript for interactivity
 │   └── assets
+│       ├── images
+│       │   └── sandra-kevine-ishimwe.jpg # Profile portrait
 │       └── fonts         # Custom font files
 ├── pages
 │   ├── about.html        # Information about me
@@ -34,6 +36,7 @@ sandra-personal-website
 
 - **About Page**: Learn more about my background and interests.
 - **Projects Page**: Explore my projects and the work I have done.
+- **Credentials**: View completed certifications and professional learning.
 - **Contact Page**: Get in touch with me through a contact form or social media links.
 
 ## Contributing
