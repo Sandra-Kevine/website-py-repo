@@ -1,6 +1,6 @@
 # Sandra Kevine Ishimwe's Personal Website
 
-Welcome to the personal website of Sandra Kevine Ishimwe, a freshman at Livingstone College. This website serves as a portfolio to showcase my background, projects, and ways to connect with me.
+Welcome to the personal website of Sandra Kevine Ishimwe, a student at Livingstone College, Class of 2029. This website serves as a portfolio to showcase my background, projects, and ways to connect with me.
 
 ## Project Structure
 
